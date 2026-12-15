@@ -47,8 +47,8 @@
       "Tạo đơn vị tính, nguyên liệu Thịt heo, món Thịt kho và khai định lượng sống theo Gam",
       "Lên món cho Thực đơn tuần, kiểm tra dự trù ngày mai và cập nhật số phần ăn thực tế"
     ],
-    "brandColor": "#0284C7",
-    "brandColorDark": "#38BDF8",
+    "brandColor": "#172554",
+    "brandColorDark": "#FBBF24",
     "composerIcon": "./assets/logo.svg",
     "logo": "./assets/logo.svg"
   },
